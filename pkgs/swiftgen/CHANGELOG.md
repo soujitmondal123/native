@@ -1,3 +1,7 @@
+## 0.2.1-wip
+
+- Bump `ffigen` dependency to `^24.0.0-wip`.
+
 ## 0.2.0
 
 - Bump ffigen and swift2objc versions.

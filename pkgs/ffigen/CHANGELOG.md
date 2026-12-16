@@ -1,5 +1,7 @@
-## 23.1.0-wip
+## 24.0.0-wip
 
+- __Breaking change__: Generate `Object?` instead of `Object` for `Dart_Handle`
+  (`ffi.Handle`) (#3995).
 - Remove dependency on `package:quiver` (#3996).
 - Handle C++ diamond inheritance by qualifying inherited member calls with direct
   base class names (#3544).
